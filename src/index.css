@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Playfair Display", ui-serif, Georgia, serif;
+
+  --color-cream-bg: #FDFBF8;
+  --color-warm-white: #FCFAFA;
+  --color-light-gray: #F0EEEB;
+  --color-matte-black: #1A1A1A;
+  
+  --color-brand-terracotta: #E2725B;
+  --color-brand-cobalt: #0047AB;
+  --color-brand-sage: #9DC183;
+  --color-brand-mustard: #E2B227;
+  --color-brand-burnt-orange: #CC5500;
+  --color-brand-soft-pink: #E8B4B8;
+  --color-brand-olive: #556B2F;
+  --color-brand-clay: #B66A50;
+}
+
+@layer base {
+  body {
+    @apply bg-cream-bg text-matte-black font-sans antialiased overflow-x-hidden;
+    background-color: #FDFBF8;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display text-matte-black;
+  }
+}
+
+/* Lenis Recommended Styles */
+html.lenis, html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+.lenis.lenis-smooth iframe {
+  pointer-events: none;
+}
+
+/* Utilities */
+.text-paint-gradient {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-brand-terracotta via-brand-clay to-brand-burnt-orange;
+}
+.glass-panel {
+  @apply bg-white/70 backdrop-blur-xl border border-black/5 rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.04)];
+}
+.paper-card {
+  @apply bg-[#FDFBF8] border border-[#E8E6E1] rounded-none shadow-[2px_4px_16px_rgba(0,0,0,0.03)] relative overflow-hidden;
+}
+
+/* Custom rough edges for paper feel */
+.edge-rough {
+  filter: url(#roughpaper);
+}
+

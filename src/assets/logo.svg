@@ -1,0 +1,19 @@
+<svg width="400" height="100" viewBox="0 0 400 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="400" height="100" fill="#F5F2ED"/>
+  
+  <!-- Paint brush stroke effect -->
+  <path d="M20 50 Q100 30, 180 50 T340 50" stroke="#8B7355" stroke-width="3" fill="none" opacity="0.3"/>
+  
+  <!-- Company Name -->
+  <text x="50" y="55" font-family="Georgia, serif" font-size="28" font-weight="500" fill="#1A1A1A">
+    Chroma
+  </text>
+  <text x="50" y="75" font-family="Arial, sans-serif" font-size="14" font-weight="300" fill="#8B7355" letter-spacing="2">
+    WALL PAINTING
+  </text>
+  
+  <!-- Decorative element -->
+  <circle cx="350" cy="50" r="15" fill="#C73E1D" opacity="0.8"/>
+  <circle cx="350" cy="50" r="8" fill="#F5F2ED"/>
+</svg>
